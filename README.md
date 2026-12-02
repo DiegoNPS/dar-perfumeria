@@ -2,6 +2,10 @@
 
 Propuesta de ecommerce para una perfumería chilena, creada como versión preliminar para presentación y portafolio. DAR es una marca provisional.
 
+![Vista de escritorio de DAR](docs/preview.jpg)
+
+[Proyecto en Vercel](https://dar-perfumeria.vercel.app) · Las vistas protegidas necesitan un enlace temporal de revisión del propietario.
+
 ## Experiencia
 
 - Diseño adaptable a escritorio y móvil, en español y pesos chilenos.
@@ -10,6 +14,14 @@ Propuesta de ecommerce para una perfumería chilena, creada como versión prelim
 - Detalles de producto, favoritos y bolsa persistentes en el navegador.
 - Vista demostrativa de checkout, sin cobros ni pedidos reales.
 - Preguntas frecuentes e información de la propuesta.
+
+## Revisión de diseño
+
+Se consultaron [Taste Skill](https://github.com/Leonxlnx/taste-skill) y [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) para el refinamiento: tipografía legible, composición editorial, fotografía protagonista, controles táctiles de 44 px, foco visible y movimiento reducido. La dirección burdeos/marfil se conserva como decisión del proyecto; las sugerencias de glassmorphism se descartaron por no encajar con la tienda.
+
+La revisión manual en navegador verificó búsqueda, categorías, resultados vacíos, orden, favoritos, ficha, bolsa, cantidades, subtotal y checkout ilustrativo. Las ocho fotografías cargaron en la publicación de Vercel. La herramienta de viewport no aplicó el tamaño móvil solicitado, por lo que la validación visual a 390 px sigue pendiente. No se afirma haber pasado los validadores automatizados completos de las skills.
+
+Más capturas: [catálogo](docs/catalogo.jpg) y [producto](docs/producto.jpg).
 
 ## Ejecutar localmente
 

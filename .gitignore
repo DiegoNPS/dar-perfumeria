@@ -7,3 +7,5 @@ preview/
 .env
 .env.*
 !.env.example
+.openai/
+project-brief.json
