@@ -1,0 +1,13 @@
+{
+  "name": "dar-perfumeria",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Concepto de ecommerce de perfumería árabe para Chile",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "check": "node --check dist/app.js && node --check server.mjs",
+    "build": "node --check dist/app.js"
+  },
+  "engines": { "node": ">=22" }
+}

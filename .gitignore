@@ -1,0 +1,9 @@
+node_modules/
+.sites/
+*.tar.gz
+*.zip
+preview/
+.vercel/
+.env
+.env.*
+!.env.example
